@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="page">
+        <h1>Will you be my Valentine?</h1>
+
+        <div class="button-row">
+            <button class="yes-button" onclick="handleYesClick()">
+                Yes
+            </button>
+
+            <button class="no-button" onclick="handleNoClick()">
+                No
+            </button>
+        </div>
+
+        <!-- Blue cat illustration -->
+        <svg class="cat" viewBox="0 0 240 200"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path
+                d="M45 163
+                C25 157 27 135 36 120
+                C25 98 36 79 55 70
+                L53 37
+                C52 23 65 22 75 32
+                L98 54
+                C119 47 140 49 159 56
+                L184 32
+                C196 21 208 29 205 44
+                L202 78
+                C220 93 220 113 211 130
+                C219 150 201 166 181 166
+                Z"
+                fill="#42b5d8"
+                stroke="#26323a"
+                stroke-width="7"
+                stroke-linejoin="round"
+            />
+
+            <path
+                d="M78 164 C95 143 157 143 178 164
+                C151 176 103 176 78 164Z"
+                fill="#ffffff"
+            />
+
+            <!-- Eyes -->
+            <path d="M68 105 Q82 116 98 107"
+                fill="none" stroke="#26323a"
+                stroke-width="5" stroke-linecap="round"/>
+
+            <path d="M145 107 Q160 116 175 104"
+                fill="none" stroke="#26323a"
+                stroke-width="5" stroke-linecap="round"/>
+
+            <!-- Mouth -->
+            <path d="M108 119 Q120 137 132 119
+                     Q144 137 155 120"
+                fill="none" stroke="#26323a"
+                stroke-width="4" stroke-linecap="round"/>
+
+            <!-- Whiskers -->
+            <path d="M179 116 L197 111 M179 124 L199 128"
+                stroke="#ffffff" stroke-width="5"
+                stroke-linecap="round"/>
+
+            <!-- Tiny pink decoration -->
+            <path d="M109 57 Q120 43 131 57
+                     Q131 70 120 74
+                     Q109 69 109 57Z"
+                fill="#ff9eb5"/>
+
+        </svg>
+    </main>
+
+</body>
+</html>
